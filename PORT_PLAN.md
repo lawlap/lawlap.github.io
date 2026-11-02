@@ -76,10 +76,10 @@ Written 2026-10-28.
 The initial port copies the old site as it is. These are proposed next changes, most important first. None of them is done yet.
 
 **Fix what's out of date or broken**
-- [ ] ALER "Walling Off Crime" has been published. The DOI now resolves to volume 25, issue 2, starting page 485. Replace "Accepted 2024 … (publication details pending)" with the full citation, and confirm the year and page range.
-- [ ] Research: the "Working and Completed Papers" heading has nothing under it. Fill it in or remove it.
-- [ ] Research: "Pollution Havens Revisited" and "Measuring Environmental Stringency" have the same one-line description, which looks like a copy-paste slip.
-- [ ] Research: the "Journal Metrics (restricted access)" SharePoint link can't be opened by visitors. Remove it from the public page.
+- [x] ALER "Walling Off Crime" has been published. The DOI now resolves to volume 25, issue 2, starting page 485. Replace "Accepted 2024 … (publication details pending)" with the full citation, and confirm the year and page range.
+- [x] Research: the "Working and Completed Papers" heading has nothing under it. Fill it in or remove it.
+- [x] Research: "Pollution Havens Revisited" and "Measuring Environmental Stringency" have the same one-line description, which looks like a copy-paste slip.
+- [x] Research: the "Journal Metrics (restricted access)" SharePoint link can't be opened by visitors. Remove it from the public page.
 - [ ] Research: the data and do-file for the EEPS paper are on NMSU SharePoint, and those links break if the account or sharing settings change. Move the replication package to a permanent home with a DOI (openICPSR, Zenodo, or a GitHub repo archived to Zenodo).
 - [ ] Teaching: the course list and syllabi date from about 2015. Replace them with current courses and syllabi.
 - [ ] Teaching: dead or moved links. Charles Holt's UVA pages are gone, and the bfwpub "Favorite Ways to Learn Economics" page doesn't load. Marketplace Live is now Marketplace Simulations (marketplace-simulation.com).
@@ -88,7 +88,7 @@ The initial port copies the old site as it is. These are proposed next changes, 
 
 **Reorganize**
 - [ ] Menu: Home · Research · Teaching · CV, with CV linking straight to the PDF. Move the "About Me" text onto Home, and rename the menu item "Lawrence D. LaPlue, III" to "Home".
-- [ ] Research: list newest first and group into Publications / Working Papers / Work in Progress. Put the extra links on one line per paper (`Abstract · PDF · Data`) instead of nested bullets.
+- [x] Research: list newest first and group into Publications / Working Papers / Work in Progress. Put the extra links on one line per paper (`Abstract · PDF · Data`) instead of nested bullets.
 - [ ] Research: post the full accepted manuscript where each publisher allows it, rather than abstract-only PDFs. Check each journal's self-archiving policy first.
 - [ ] Blog: it has one post from 2017. Move "Rent vs Buy" under a small "Resources" page and drop Blog from the menu, unless you plan to write more posts.
 - [ ] Home: add links to your Google Scholar, ORCID, RePEc/IDEAS and SSRN profiles.

@@ -188,3 +188,11 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 20px 0; }
   .alignleft { float: none; display: block; margin: 0 auto 20px; }
   .entry-content ul { padding-left: 24px; }
 }
+
+/* Research page: one entry per paper, links on their own line */
+
+.entry-content ul.papers { padding-left: 0; list-style: none; }
+.papers li { margin: 0 0 18px; }
+.paper-links, .paper-note { display: block; font-size: 16px; }
+.paper-links { font-family: var(--sans); }
+.paper-note { color: #666; font-style: italic; }
