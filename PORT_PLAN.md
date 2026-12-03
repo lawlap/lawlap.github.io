@@ -105,7 +105,7 @@ The initial port copied the old site as it was. These are the follow-up changes,
 - **Hosting:** NMSU OneDrive (Stream), shared with NMSU sign-in only (or only with enrolled students). Videos never go in this repo: it is public and GitHub caps files at 100 MB.
 - **Site:** a Classes → ECON 2120G page lists topics in syllabus order and links to each Stream video.
 - **First course:** ECON 2120G (Principles of Microeconomics). Pick the best recording of each topic from the Spring and Fall 2026 Zoom recordings (video, transcript and chat), trim them, and shrink them to 1080p before uploading.
-- **Waiting on:** a recent 2120G syllabus with its schedule, and the recordings, one folder per semester outside OneDrive (e.g. `C:\ClassVideos\ECON21206-spring`).
+- **Waiting on:** a recent 2120G syllabus with its schedule, and the recordings, one folder per semester outside OneDrive (e.g. `C:/ClassVideos/ECON2120/2026-spring`).
 
 ## Decision: keep or drop the domain?
 
