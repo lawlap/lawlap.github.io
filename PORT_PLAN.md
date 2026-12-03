@@ -58,18 +58,19 @@ Written 2026-10-28.
 - [x] Preview locally and check every link.
 
 ### 3. Publish
-- [ ] Push to `main`.
-- [ ] GitHub repo → **Settings → Pages → Source: Deploy from a branch → `main` / root**.
-- [ ] Confirm that `https://lawlap.github.io` loads and every PDF link works.
+- [x] Push to `main`.
+- [x] GitHub repo → **Settings → Pages → Source: Deploy from a branch → `main` / root**.
+- [x] Confirm that `https://lawlap.github.io` loads and every PDF link works.
 
 ### 4. Repoint the world to the new URL
 - [ ] Update the website link in: your CV PDF, NMSU faculty profile, Google Scholar, ORCID, RePEc/IDEAS, SSRN, LinkedIn, and your email signatures.
 - [ ] Search your published papers and working papers for `lawrencelaplue.com`. Printed links can't be changed, which is part of the case for keeping the domain (see the decision below).
 
 ### 5. Wind down WordPress.com
-- [ ] Turn off auto-renew for the plan, so it lapses at the end of the current term. Don't cancel early unless you get a refund.
-- [ ] Optional: before it lapses, add a line to the old home page saying "This site has moved to lawlap.github.io".
-- [ ] Decide what happens to the domain (below) **before** its renewal date.
+- [x] Turn off auto-renew for the plan, so it lapses at the end of the current term. Don't cancel early unless you get a refund.
+- [x] Live on lawrencelaplue.com via GitHub Pages since 2026-12-03, HTTPS enforced (GitHub renews the certificate itself). Old WordPress site set to Private.
+- [ ] Delete the WordPress.com site after a few weeks of using the new one (Settings → General → Delete site). Re-export first if anything changed there after 2026-10-29.
+- [x] Decide what happens to the domain (below) **before** its renewal date.
 
 ## After the port: suggested updates
 
