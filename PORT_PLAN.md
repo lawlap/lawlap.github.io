@@ -100,6 +100,13 @@ The initial port copied the old site as it was. These are the follow-up changes,
 - [ ] Current teaching, such as econometrics, with a short note on how you teach it, plus links to any public materials.
 - [ ] Updated photos. The headshot is from 2017.
 
+## Class support videos (decided 2026-12-03)
+
+- **Hosting:** NMSU OneDrive (Stream), shared with NMSU sign-in only (or only with enrolled students). Videos never go in this repo: it is public and GitHub caps files at 100 MB.
+- **Site:** a Classes → ECON 2120G page lists topics in syllabus order and links to each Stream video.
+- **First course:** ECON 2120G (Principles of Microeconomics). Pick the best recording of each topic from the Spring and Fall 2026 Zoom recordings (video, transcript and chat), trim them, and shrink them to 1080p before uploading.
+- **Waiting on:** a recent 2120G syllabus with its schedule, and the recordings, one folder per semester outside OneDrive (e.g. `C:\ClassVideos\ECON21206-spring`).
+
 ## Decision: keep or drop the domain?
 
 **Decided (2026-12-03): keep it.** The domain moved to Cloudflare Registrar and is paid through 2029-09-27. GitHub Pages serves the site directly at lawrencelaplue.com: the `CNAME` file and the repo's Pages setting are in place. Cutover = point Cloudflare DNS at GitHub (4 `A` + 4 `AAAA` records for the root, `www` CNAME → `lawlap.github.io`, all "DNS only"), keeping the Zoho `MX`/`TXT` records. Then turn on Enforce HTTPS and wind down WordPress.com.
