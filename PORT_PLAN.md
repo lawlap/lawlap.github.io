@@ -74,7 +74,7 @@ Written 2026-10-28.
 
 ## After the port: suggested updates
 
-The initial port copies the old site as it is. These are proposed next changes, most important first. None of them is done yet.
+The initial port copied the old site as it was. These are the follow-up changes, most important first; ticked items are done (menu reorg, Resources page and link fixes on 2026-12-03).
 
 **Fix what's out of date or broken**
 - [x] ALER "Walling Off Crime" has been published. The DOI now resolves to volume 25, issue 2, starting page 485. Replace "Accepted 2024 … (publication details pending)" with the full citation, and confirm the year and page range.
@@ -83,16 +83,16 @@ The initial port copies the old site as it is. These are proposed next changes, 
 - [x] Research: the "Journal Metrics (restricted access)" SharePoint link can't be opened by visitors. Remove it from the public page.
 - [ ] Research: the data and do-file for the EEPS paper are on NMSU SharePoint, and those links break if the account or sharing settings change. Move the replication package to a permanent home with a DOI (openICPSR, Zenodo, or a GitHub repo archived to Zenodo).
 - [ ] Teaching: the course list and syllabi date from about 2015. Replace them with current courses and syllabi.
-- [ ] Teaching: dead or moved links. Charles Holt's UVA pages are gone, and the bfwpub "Favorite Ways to Learn Economics" page doesn't load. Marketplace Live is now Marketplace Simulations (marketplace-simulation.com).
+- [x] Teaching: dead or moved links. Charles Holt's UVA pages are gone, and the bfwpub "Favorite Ways to Learn Economics" page doesn't load. Marketplace Live is now Marketplace Simulations (marketplace-simulation.com).
 - [ ] CV PDF dates from July 2022. Upload a current one.
-- [ ] Contact: make the email address a `mailto:` link.
+- [x] Contact: make the email address a `mailto:` link.
 
 **Reorganize**
-- [ ] Menu: Home · Research · Teaching · CV, with CV linking straight to the PDF. Move the "About Me" text onto Home, and rename the menu item "Lawrence D. LaPlue, III" to "Home".
+- [x] Menu: Home · Research · Teaching · CV, with CV linking straight to the PDF. Move the "About Me" text onto Home, and rename the menu item "Lawrence D. LaPlue, III" to "Home".
 - [x] Research: list newest first and group into Publications / Working Papers / Work in Progress. Put the extra links on one line per paper (`Abstract · PDF · Data`) instead of nested bullets.
 - [ ] Research: post the full accepted manuscript where each publisher allows it, rather than abstract-only PDFs. Check each journal's self-archiving policy first.
-- [ ] Blog: it has one post from 2017. Move "Rent vs Buy" under a small "Resources" page and drop Blog from the menu, unless you plan to write more posts.
-- [ ] Home: add links to your Google Scholar, ORCID, RePEc/IDEAS and SSRN profiles.
+- [x] Blog: it has one post from 2017. Move "Rent vs Buy" under a small "Resources" page and drop Blog from the menu, unless you plan to write more posts.
+- [ ] Home: add links to your Google Scholar, ORCID, RePEc/IDEAS and SSRN profiles. (ORCID and the NMSU profile are linked; send the Scholar, RePEc and SSRN IDs.)
 - [ ] Header: change the tagline "Economics" to "Associate Professor of Economics, New Mexico State University". Optionally replace the East Tennessee header photo with a local one.
 
 **New content worth considering**

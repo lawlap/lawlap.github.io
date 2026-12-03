@@ -1,11 +1,11 @@
 # Main menu, in order. Edit here to change the menu on every page.
-- title: "Lawrence D. LaPlue, III"
+- title: Home
   url: /
-- title: Teaching
-  url: /teaching/
 - title: Research
   url: /research/
-- title: Curriculum Vitae / About Me
-  url: /cv/
-- title: Blog
-  url: /blog/
+- title: Teaching
+  url: /teaching/
+- title: CV
+  url: /files/laplue_cv.pdf
+- title: Resources
+  url: /resources/
