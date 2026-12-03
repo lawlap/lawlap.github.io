@@ -101,7 +101,7 @@ The initial port copies the old site as it is. These are proposed next changes, 
 
 ## Decision: keep or drop the domain?
 
-**Status (2026-10-28):** undecided. The current term runs about 10 more months (to roughly Aug 2027; check the exact date in WordPress.com → Upgrades → Domains). Decide at least a month before renewal, because a transfer to another registrar can take up to a week.
+**Decided (2026-12-03): keep it.** The domain moved to Cloudflare Registrar and is paid through 2029-09-27. GitHub Pages serves the site directly at lawrencelaplue.com: the `CNAME` file and the repo's Pages setting are in place. Cutover = point Cloudflare DNS at GitHub (4 `A` + 4 `AAAA` records for the root, `www` CNAME → `lawlap.github.io`, all "DNS only"), keeping the Zoho `MX`/`TXT` records. Then turn on Enforce HTTPS and wind down WordPress.com.
 
 | | Drop it | Keep it (~$12–20/yr at a registrar such as Cloudflare or Porkbun) |
 |---|---|---|
