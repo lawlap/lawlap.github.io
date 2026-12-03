@@ -1,0 +1,1 @@
+Copies of files at the addresses the old WordPress site used (`/wp-content/uploads/...`), so links in old CVs, papers and emails keep working. The site itself links to `/files/`. If you replace a file in `/files/`, replace its copy here too.

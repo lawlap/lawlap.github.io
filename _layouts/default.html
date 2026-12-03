@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }} | {{ site.tagline }}{% else %}{{ page.title }} | {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Basic:ital,wght@0,400;0,700;1,400;1,700&family=Open+Sans:wght@400;800&display=swap">
+  <link rel="stylesheet" href="{{ '/css/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-branding">
+      <p class="site-title"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></p>
+      <p class="site-description">{{ site.tagline }}</p>
+    </div>
+    <nav class="main-navigation" aria-label="Main">
+      <ul>
+        {%- for item in site.data.nav %}
+        {%- assign current = false %}
+        {%- if item.url == "/" %}{% if page.url == "/" %}{% assign current = true %}{% endif %}
+        {%- elsif page.url contains item.url %}{% assign current = true %}{% endif %}
+        <li><a href="{{ item.url | relative_url }}"{% if current %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </header>
+
+  <div class="site-content">
+    <main class="content-area">
+      {%- unless page.breadcrumb == false %}
+      <div class="breadcrumbs"><a class="breadcrumbs-root" href="{{ '/' | relative_url }}">Home</a><span class="breadcrumbs-current">{{ page.breadcrumb | default: page.title }}</span></div>
+      {%- endunless %}
+      <div class="article-wrapper">
+{{ content }}
+      </div>
+    </main>
+    {%- unless page.sidebar == false %}
+
+    {% include sidebar.html %}
+    {%- endunless %}
+  </div>
+
+  <footer class="site-footer">© {{ site.title }}</footer>
+</body>
+</html>
