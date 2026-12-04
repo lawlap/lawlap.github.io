@@ -1,0 +1,14 @@
+{%- comment -%} Collapsible journal indicators for one publication. Usage: {% include journal-metrics.html j="JEEM" %} {%- endcomment -%}
+{%- assign m = site.data.journal_metrics -%}
+{%- assign j = m.journals[include.j] -%}
+<details class="metrics">
+  <summary>Journal indicators: SJR {{ j.sjr }} ({{ j.best_q }}) · ABDC {{ j.abdc }}</summary>
+  <table>
+    <tr><th scope="row">SJR {{ m.sjr_year }}</th><td>{{ j.sjr }}</td></tr>
+    <tr><th scope="row">SJR category rank</th><td>{% for c in j.categories %}{% assign pct = c.rank | times: 100.0 | divided_by: c.of | ceil %}{{ c.name }}: {{ c.rank }} of {{ c.of }} ({{ c.q }}, top {{ pct }}%){% unless forloop.last %}<br>{% endunless %}{% endfor %}</td></tr>
+    <tr><th scope="row">H-index</th><td>{{ j.h_index }}</td></tr>
+    <tr><th scope="row">Cites/Doc. (2, 3, 4 yr)</th><td>{{ j.cites.y2 }} · {{ j.cites.y3 }} · {{ j.cites.y4 }}</td></tr>
+    <tr><th scope="row">ABDC {{ m.abdc_year }}</th><td>{{ j.abdc }}</td></tr>
+  </table>
+  <span class="metrics-src">Sources: <a href="https://www.scimagojr.com/journalsearch.php?q={{ j.scimago_id }}&amp;tip=sid">SCImago ({{ j.name }})</a> · <a href="{{ m.abdc_url }}">ABDC Journal Quality List</a></span>
+</details>

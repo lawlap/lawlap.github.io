@@ -105,7 +105,11 @@ The initial port copied the old site as it was. These are the follow-up changes,
 - **Hosting:** NMSU OneDrive (Stream), shared with NMSU sign-in only (or only with enrolled students). Videos never go in this repo: it is public and GitHub caps files at 100 MB.
 - **Site:** a Classes → ECON 2120G page lists topics in syllabus order and links to each Stream video.
 - **First course:** ECON 2120G (Principles of Microeconomics). Pick the best recording of each topic from the Spring and Fall 2026 Zoom recordings (video, transcript and chat), trim them, and shrink them to 1080p before uploading.
-- **Waiting on:** a recent 2120G syllabus with its schedule, and the recordings, one folder per semester outside OneDrive (e.g. `C:/ClassVideos/ECON2120/2026-spring`).
+- **Status (2026-12-04):** 16 clips are cut and saved in OneDrive (`Teaching\ECON 2120G - Principles of Micro\Class videos\Clips`), each shared by an NMSU-only view link. The page is `classes/econ-2120g/`, and its list is `_data/econ2120_videos.yml` (a video with an empty `url` shows "coming soon"). The menu has a new **Classes** item.
+
+## Research page journal indicators
+
+Each publication has a collapsible "Journal indicators" box (`_includes/journal-metrics.html`) fed by `_data/journal_metrics.yml`: SCImago SJR, category rank and quartile, H-index, Cites/Doc. over 2, 3 and 4 years, and the ABDC rating. The figures are SJR 2025 and ABDC 2025, checked December 2026; update the yml when SCImago publishes a new year. The CV PDF (`files/laplue_cv.pdf`) is exported from `LaPlue CV.lyx` in the NMSU OneDrive folder with LyX 2.4.
 
 ## Decision: keep or drop the domain?
 

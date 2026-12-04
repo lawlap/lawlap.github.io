@@ -1,0 +1,76 @@
+# Journal indicators shown under each publication on the Research page (_includes/journal-metrics.html).
+# SCImago: SJR 2025 release (Scopus data for 2025, published 2026), read from each journal's SCImago page
+#   and the 2025 subject-category rankings. Cites/Doc. = citations per document over 2, 3 or 4 years.
+# ABDC: Journal Quality List 2025 (same ratings as the 2022 list for all six journals).
+# Update these when SCImago publishes the next release.
+sjr_year: 2025
+abdc_year: 2025
+checked: "December 2026"
+abdc_url: "https://abdc.edu.au/abdc-journal-quality-list/"
+
+journals:
+  JEEM:
+    name: "Journal of Environmental Economics and Management"
+    scimago_id: 23352
+    sjr: "2.968"
+    best_q: Q1
+    categories:
+      - { name: "Economics and Econometrics", q: Q1, rank: 50, of: 759 }
+      - { name: "Management, Monitoring, Policy and Law", q: Q1, rank: 5, of: 438 }
+    h_index: 168
+    cites: { y2: "7.126", y3: "7.450", y4: "7.991" }
+    abdc: "A*"
+  REE:
+    name: "Resource and Energy Economics"
+    scimago_id: 27614
+    sjr: "1.319"
+    best_q: Q1
+    categories:
+      - { name: "Economics and Econometrics", q: Q1, rank: 139, of: 759 }
+    h_index: 89
+    cites: { y2: "3.407", y3: "4.180", y4: "3.957" }
+    abdc: "A"
+  CJE:
+    name: "Canadian Journal of Economics"
+    scimago_id: 21386
+    sjr: "0.893"
+    best_q: Q2
+    categories:
+      - { name: "Economics and Econometrics", q: Q2, rank: 212, of: 759 }
+    h_index: 85
+    cites: { y2: "1.019", y3: "1.464", y4: "1.560" }
+    abdc: "A"
+  EDQ:
+    name: "Economic Development Quarterly"
+    scimago_id: 28465
+    sjr: "0.739"
+    best_q: Q1
+    categories:
+      - { name: "Urban Studies", q: Q1, rank: 49, of: 293 }
+      - { name: "Development", q: Q1, rank: 67, of: 312 }
+      - { name: "Economics and Econometrics", q: Q2, rank: 254, of: 759 }
+    h_index: 59
+    cites: { y2: "1.849", y3: "2.278", y4: "2.144" }
+    abdc: "B"
+  EEPS:
+    name: "Environmental Economics and Policy Studies"
+    scimago_id: 19700167301
+    sjr: "0.691"
+    best_q: Q2
+    categories:
+      - { name: "Economics and Econometrics", q: Q2, rank: 268, of: 759 }
+      - { name: "Management, Monitoring, Policy and Law", q: Q2, rank: 164, of: 438 }
+    h_index: 40
+    cites: { y2: "3.873", y3: "3.374", y4: "3.256" }
+    abdc: "B"
+  ALER:
+    name: "American Law and Economics Review"
+    scimago_id: 145595
+    sjr: "0.193"
+    best_q: Q3
+    categories:
+      - { name: "Law", q: Q3, rank: 686, of: 1155 }
+      - { name: "Finance", q: Q4, rank: 274, of: 347 }
+    h_index: 43
+    cites: { y2: "0.667", y3: "0.615", y4: "0.872" }
+    abdc: "B"

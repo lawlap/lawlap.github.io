@@ -1,0 +1,23 @@
+---
+title: "ECON 2120G: Principles of Microeconomics"
+breadcrumb: "ECON 2120G"
+description: "Short topic videos for ECON 2120G, Principles of Microeconomics, at New Mexico State University."
+---
+<article>
+  <h1 class="entry-title">ECON 2120G: Principles of Microeconomics</h1>
+  <div class="entry-content">
+    <p>Short videos from my online office-hour sessions, one or two per topic, in syllabus order. Each works through a chapter of Cowen and Tabarrok, <em>Modern Principles of Economics</em>. Use them alongside the textbook and its videos, not instead of them.</p>
+    <p>The videos are on NMSU OneDrive. Sign in with your NMSU account to watch.</p>
+    <hr>
+    {%- assign chapters = site.data.econ2120_videos | group_by: "chapter" %}
+    {%- for ch in chapters %}
+    <p class="section-label small">Chapter {{ ch.name }}: {{ ch.items[0].topic }}</p>
+    <ul class="papers">
+      {%- for v in ch.items %}
+      <li>{% if v.url != "" %}<a href="{{ v.url }}"><strong>{{ v.title }}</strong></a>{% else %}<strong>{{ v.title }}</strong>{% endif %}
+        <span class="paper-note">{{ v.minutes }} min{% if v.url == "" %} · coming soon{% endif %}</span></li>
+      {%- endfor %}
+    </ul>
+    {%- endfor %}
+  </div>
+</article>
