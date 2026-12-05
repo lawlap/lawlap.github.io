@@ -1,0 +1,31 @@
+# ECON 2120G Canvas modules (Fall 2026 shell), in order. The class-video page groups videos by these.
+# Module numbers follow Cowen & Tabarrok chapters; Module 14 also covers Ch. 19.
+# Exam notes in the Canvas names, e.g. "(and Mid-term 1)", are left out here. Module 0 (Intro) has no video.
+- module: 1
+  title: Big Ideas
+- module: 2
+  title: Trade and Comparative Advantage
+- module: 3
+  title: Supply and Demand
+- module: 4
+  title: Equilibrium and Prices
+- module: 5
+  title: Elasticity
+- module: 6
+  title: Taxes and Subsidies
+- module: 7
+  title: The Price System
+- module: 8
+  title: Price Ceiling and Floor (Price Controls)
+- module: 9
+  title: International Trade
+- module: 10
+  title: Externalities
+- module: 11
+  title: Cost and Profits
+- module: 12
+  title: Competition and the Invisible Hand
+- module: 13
+  title: Monopoly
+- module: 14
+  title: Price Discrimination (and Public Goods)
