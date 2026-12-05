@@ -88,7 +88,7 @@ The initial port copied the old site as it was. These are the follow-up changes,
 - [x] Contact: make the email address a `mailto:` link.
 
 **Reorganize**
-- [x] Menu: Home · Research · Teaching · CV, with CV linking straight to the PDF. Move the "About Me" text onto Home, and rename the menu item "Lawrence D. LaPlue, III" to "Home".
+- [x] Menu: Home · Research · Teaching · CV, with CV linking straight to the PDF. Move the "About Me" text onto Home, and rename the menu item "Lawrence D. LaPlue, III" to "Home". (2026-12-05: at Lawrence's request, About Me moved back off Home to its own page, /about/, with its own menu tab. /cv/ still forwards to the CV PDF.)
 - [x] Research: list newest first and group into Publications / Working Papers / Work in Progress. Put the extra links on one line per paper (`Abstract · PDF · Data`) instead of nested bullets.
 - [ ] Research: post the full accepted manuscript where each publisher allows it, rather than abstract-only PDFs. Check each journal's self-archiving policy first.
 - [x] Blog: it has one post from 2017. Move "Rent vs Buy" under a small "Resources" page and drop Blog from the menu, unless you plan to write more posts.
