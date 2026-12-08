@@ -104,7 +104,7 @@ The initial port copied the old site as it was. These are the follow-up changes,
 
 - **Hosting:** NMSU OneDrive (Stream), shared with NMSU sign-in only (or only with enrolled students). Videos never go in this repo: it is public and GitHub caps files at 100 MB.
 - **Site:** a Classes → ECON 2120G page lists topics in syllabus order and links to each Stream video.
-- **First course:** ECON 2120G (Principles of Microeconomics). Pick the best recording of each topic from the Spring and Fall 2026 Zoom recordings (video, transcript and chat), trim them, and shrink them to 1080p before uploading.
+- **First course:** ECON 2120G (Principles of Microeconomics). Pick the best recording of each topic from the Spring and Fall 2026 Zoom recordings (video, transcript and chat), trim them, and upload them at Zoom's native resolution (Stream plays up to 1080p; Download gives the full file).
 - **Status (2026-12-04):** 16 clips are cut and saved in OneDrive (`Teaching\ECON 2120G - Principles of Micro\Class videos\Clips`), each shared by an NMSU-only view link. The page is `classes/econ-2120g/`, and its list is `_data/econ2120_videos.yml` (a video with an empty `url` shows "coming soon"). The menu has a new **Classes** item.
 
 ## Research page journal indicators
